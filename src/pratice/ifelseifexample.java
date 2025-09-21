@@ -2,7 +2,7 @@ package pratice;
 
 public class ifelseifexample {
     public static void main(String[] args) {
-        int marks = -62;
+        int marks = -6;
 
         if (marks >= 90) {
             System.out.println("Grade: A+");
